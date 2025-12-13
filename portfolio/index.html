@@ -1,0 +1,612 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hiba Ait Lahouari — Portfolio</title>
+  <meta name="description" content="Portfolio de Hiba — Science des Données, Intelligence Artificielle, Projets et Compétences"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="particles-js"></div>
+
+<header class="site-header">
+  <div class="container">
+    <div class="logo-wrapper">
+      <span class="logo-icon">
+        <img src="C:\Users\ait lahouari\Downloads\portfolio\portfolio\assets\Capture d'écran 2025-11-26 113129.png" alt="Logo Hiba" class="logo-img">
+      </span>
+    </div>
+
+    <div class="header-actions">
+      <button id="themeToggle" class="theme-toggle" aria-label="Changer de thème">
+        <i class="fas fa-moon"></i>
+      </button>
+
+      <select id="langSwitch" class="lang-switch">
+        <option value="fr">FR</option>
+        <option value="en">EN</option>
+        <option value="ar">AR</option>
+      </select>
+
+      <button id="menuToggle" class="menu-toggle" aria-expanded="false" aria-label="Ouvrir le menu">☰</button>
+    </div>
+
+    <nav id="nav" class="nav">
+      <a href="#home" data-i18n="nav_home">Accueil</a>
+      <a href="#skills" data-i18n="nav_skills">Compétences</a>
+      <a href="#projects" data-i18n="nav_projects">Projets</a>
+      <a href="#contact" data-i18n="nav_contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- HERO SECTION -->
+<section id="home" class="hero">
+  <div class="container hero-container">
+    <div class="hero-text">
+      <span class="badge" data-i18n="hero_badge">Étudiante en Data Science & IA</span>
+      <h1 data-i18n="hero_title">Bonjour, je suis Hiba Ait Lahouari</h1>
+      <p data-i18n="hero_paragraph">Étudiante passionnée en Science des Données et Intelligence Artificielle, spécialisée dans les systèmes intelligents, le Big Data, le machine learning et la cybersécurité. Je conçois des solutions innovantes pour résoudre des problèmes réels à travers l’IA, les systèmes embarqués et l’ingénierie logicielle.</p>
+
+      <div class="hero-buttons">
+        <a href="#contact" class="btn btn-primary" data-i18n="hero_cta_primary">Discutons →</a>
+        
+        <a href="assets/essai (1).pdf" class="btn btn-secondary" data-i18n="hero_cta_resume" download target="_blank" rel="noreferrer">Télécharger mon CV</a>
+      </div>
+
+      <div class="social-icons">
+        <a href="https://github.com/" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/hiba-ait-lahouari-63b30a2b9/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <img src="assets/WhatsApp Image 2024-05-10 à 20.29.29_d5a28942.jpg" alt="Photo de Hiba Ait Lahouari">
+      <div class="overlay-badge">AI & Data Enthusiast</div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPÉTENCES -->
+<section id="skills" class="skills-section">
+  <div class="container">
+    <h2 data-i18n="skills_title">COMPÉTENCES</h2>
+
+    <div class="skills-accordion">
+      <div class="skill-item">
+        <h3 class="skill-title" data-target="prog">Programmation</h3>
+        <ul class="skill-content" id="prog">
+          <li>Python</li>
+          <li>Java</li>
+          <li>PHP</li>
+          <li>JavaScript</li>
+          <li>SQL</li>
+        </ul>
+      </div>
+
+      <div class="skill-item">
+        <h3 class="skill-title" data-target="frameworks">Frameworks & Librairies</h3>
+        <ul class="skill-content" id="frameworks">
+          <li>Django</li>
+          <li>Flask</li>
+          <li>React</li>
+          <li>Pandas</li>
+          <li>NumPy</li>
+          <li>Matplotlib</li>
+        </ul>
+      </div>
+
+      <div class="skill-item">
+        <h3 class="skill-title" data-target="cloud">Big Data & Cloud</h3>
+        <ul class="skill-content" id="cloud">
+          <li>Hadoop</li>
+          <li>Spark MLlib</li>
+          <li>Kafka</li>
+          <li>Docker</li>
+          <li>Linux</li>
+        </ul>
+      </div>
+
+      <div class="skill-item">
+        <h3 class="skill-title" data-target="security">Cybersécurité</h3>
+        <ul class="skill-content" id="security">
+          <li>MobSF</li>
+          <li>Kali Linux</li>
+          <li>Genymotion</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- PROJETS -->
+<section id="projects" class="projects-section">
+  <div class="container">
+    <h2 data-i18n="projects_title">PROJETS</h2>
+    <div class="projects-grid">
+
+      <!-- Django Platform -->
+      <div class="project-card" data-project="django-platform">
+        <img src="C:\Users\ait lahouari\Downloads\portfolio\portfolio\assets\django-datascientest.png" alt="Plateforme Django">
+        <h3>Plateforme Django — Data Visualisation</h3>
+        <p>Plateforme de traitement et visualisation de données avec Django.</p>
+        <button class="view-details">Voir détails</button>
+      </div>
+
+      <!-- Java GUI App -->
+      <div class="project-card" data-project="java-gui">
+        <img src="C:\Users\ait lahouari\Downloads\portfolio\portfolio\assets\OIP.webp" alt="Application Java">
+        <h3>Application Java — Gestion de Boissons</h3>
+        <p>Application GUI en Java pour gérer et commander des boissons.</p>
+        <button class="view-details">Voir détails</button>
+      </div>
+
+      <!-- Academic Website -->
+      <div class="project-card" data-project="academic-site">
+        <img src="C:\Users\ait lahouari\Downloads\portfolio\portfolio\assets\html css and javascript.jpeg" alt="Site académique">
+        <h3>Site Académique — Ressources de Modules</h3>
+        <p>Site web regroupant cours, TD, TP et examens.</p>
+        <button class="view-details">Voir détails</button>
+      </div>
+
+      <!-- Cybersecurity Project -->
+      <div class="project-card" data-project="cybersecurity">
+        <img src="C:\Users\ait lahouari\Downloads\portfolio\portfolio\assets\what-is-cybersecurity.jpg" alt="Cybersécurité">
+        <h3>Projet Cybersécurité — Analyse de Failles</h3>
+        <p>Analyse des vulnérabilités d’une application mobile.</p>
+        <button class="view-details">Voir détails</button>
+      </div>
+
+      <!-- ML Fashion MNIST -->
+      <div class="project-card" data-project="fashion-mnist">
+        <img src="C:\Users\ait lahouari\Downloads\portfolio\portfolio\assets\OIP (1).webp" alt="Fashion MNIST">
+        <h3>Machine Learning — Fashion MNIST</h3>
+        <p>Classification des vêtements via modèles ML.</p>
+        <button class="view-details">Voir détails</button>
+      </div>
+
+      <!-- Iris Safe -->
+      <div class="project-card" data-project="iris-safe">
+        <img src="C:\Users\ait lahouari\Downloads\portfolio\portfolio\assets\WhatsApp Image 2025-11-26 à 11.11.09_65d40495.jpg" alt="Coffre intelligent">
+        <h3>Coffre Intelligent — Reconnaissance de l’Iris</h3>
+        <p>Projet IoT de sécurité basé sur l’iris.</p>
+        <button class="view-details">Voir détails</button>
+      </div>
+
+      <!-- Big Data Pipeline -->
+      <div class="project-card" data-project="bigdata-pipeline">
+        <img src="C:\Users\ait lahouari\Downloads\portfolio\portfolio\assets\OIP (2).webp" alt="Big Data Pipeline">
+        <h3>Pipeline Big Data — Prédiction Épidémique</h3>
+        <p>Pipeline Hadoop + Spark MLlib + Kafka.</p>
+        <button class="view-details">Voir détails</button>
+      </div>
+
+      <!-- Object Detection -->
+      <div class="project-card" data-project="object-detection">
+        <img src="C:\Users\ait lahouari\Downloads\portfolio\portfolio\assets\th.webp" alt="Détection d’objets">
+        <h3>Système embarqué — Détection d’Objets</h3>
+        <p>Détection + estimation de distance via Raspberry Pi.</p>
+        <button class="view-details">Voir détails</button>
+      </div>
+
+      <!-- AI Brand Assistant -->
+      <div class="project-card" data-project="ai-brand-assistant">
+        <img src="C:\Users\ait lahouari\Downloads\portfolio\portfolio\assets\WhatsApp Image 2025-11-26 à 11.20.38_c0fec1c6.jpg" alt="Assistant IA">
+        <h3>Assistant IA — Branding & Logo</h3>
+        <p>Assistant IA aidant les utilisateurs à créer leur marque.</p>
+        <button class="view-details">Voir détails</button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ========================= -->
+<!--      PROJECT MODALS       -->
+<!-- ========================= -->
+
+<div id="projectModals">
+
+  <!-- Django Platform Modal -->
+  <div class="project-modal" id="modal-django-platform">
+    <div class="modal-content">
+      <span class="close-modal">&times;</span>
+      <h2>Plateforme Django — Data Visualisation</h2>
+      <img src="assets/project1.jpg" alt="">
+      <p>Réalisation d’une plateforme complète permettant la visualisation, le filtrage et le traitement de données. Intégration de graphiques dynamiques et d’opérations de data cleaning.</p>
+      <div class="tech-used">Technologies : Django, Python, Pandas, HTML/CSS</div>
+    </div>
+  </div>
+
+  <!-- Java GUI Modal -->
+  <div class="project-modal" id="modal-java-gui">
+    <div class="modal-content">
+      <span class="close-modal">&times;</span>
+      <h2>Application Java — Gestion de Boissons</h2>
+      <img src="assets/project2.jpg" alt="">
+      <p>Développement d’une application Java avec interface graphique Swing/JFrame permettant la gestion des boissons, commandes et inventaires.</p>
+      <div class="tech-used">Technologies : Java, Swing, MySQL</div>
+    </div>
+  </div>
+
+  <!-- Academic Site Modal -->
+  <div class="project-modal" id="modal-academic-site">
+    <div class="modal-content">
+      <span class="close-modal">&times;</span>
+      <h2>Site Académique</h2>
+      <img src="assets/project3.jpg" alt="">
+      <p>Création d’un site web regroupant toutes les ressources pédagogiques de la filière : cours, TD, TP, examens, supports PDF et interactions étudiants.</p>
+      <div class="tech-used">Technologies : HTML, CSS, PHP, JS</div>
+    </div>
+  </div>
+
+  <!-- Cybersecurity Modal -->
+  <div class="project-modal" id="modal-cybersecurity">
+    <div class="modal-content">
+      <span class="close-modal">&times;</span>
+      <h2>Projet Cybersécurité — Analyse de Failles</h2>
+      <img src="assets/project4.jpg" alt="">
+      <p>Analyse complète des vulnérabilités d’une application mobile via l’émulateur Genymotion et MobSF. Simulation d’attaques, exploitation et rapport final détaillé.</p>
+      <div class="tech-used">Technologies : MobSF, Genymotion, Kali Linux</div>
+    </div>
+  </div>
+
+  <!-- Fashion MNIST Modal -->
+  <div class="project-modal" id="modal-fashion-mnist">
+    <div class="modal-content">
+      <span class="close-modal">&times;</span>
+      <h2>Machine Learning — Fashion MNIST</h2>
+      <img src="assets/project5.jpg" alt="">
+      <p>Entraînement de modèles de classification pour identifier des vêtements à partir du dataset Fashion MNIST : SVM, CNN, Random Forest.</p>
+      <div class="tech-used">Technologies : Python, TensorFlow, Scikit-Learn</div>
+    </div>
+  </div>
+
+  <!-- Iris Safe Modal -->
+  <div class="project-modal" id="modal-iris-safe">
+    <div class="modal-content">
+      <span class="close-modal">&times;</span>
+      <h2>Coffre Intelligent — Reconnaissance de l’Iris</h2>
+      <img src="assets/project6.jpg" alt="">
+      <p>Création d’un coffre sécurisé capable de s’ouvrir grâce à la reconnaissance de l’iris. Un projet entrepreneurial destiné à la protection des biens.</p>
+      <div class="tech-used">Technologies : OpenCV, Raspberry Pi, Python</div>
+    </div>
+  </div>
+
+  <!-- Big Data Pipeline Modal -->
+  <div class="project-modal" id="modal-bigdata-pipeline">
+    <div class="modal-content">
+      <span class="close-modal">&times;</span>
+      <h2>Pipeline Big Data — Prédiction Épidémique</h2>
+      <img src="assets/project7.jpg" alt="">
+      <p>Pipeline complet Hadoop + Spark MLlib + Kafka permettant de prédire en temps réel les jours épidémiques à partir d’un flux continu.</p>
+      <div class="tech-used">Technologies : Hadoop, Spark, Kafka, MLlib</div>
+    </div>
+  </div>
+
+  <!-- Object Detection Modal -->
+  <div class="project-modal" id="modal-object-detection">
+    <div class="modal-content">
+      <span class="close-modal">&times;</span>
+      <h2>Système embarqué — Détection d’Objets</h2>
+      <img src="assets/project8.jpg" alt="">
+      <p>Système embarqué basé sur Raspberry Pi pour détecter les objets et estimer la distance en temps réel.</p>
+      <div class="tech-used">Technologies : Raspberry Pi, Python, OpenCV</div>
+    </div>
+  </div>
+
+  <!-- AI Brand Assistant Modal -->
+  <div class="project-modal" id="modal-ai-brand-assistant">
+    <div class="modal-content">
+      <span class="close-modal">&times;</span>
+      <h2>Assistant IA — Branding & Logo</h2>
+      <img src="assets/project9.jpg" alt="">
+      <p>Assistant IA intelligent aidant les créateurs de marques : analyse de logos, conseils, génération automatique et guidage personnalisé.</p>
+      <div class="tech-used">Technologies : Python, IA Générative, Vision</div>
+    </div>
+  </div>
+
+</div>
+
+<!-- BLOC 3 — CONTACT -->
+<section id="contact" class="contact-section">
+  <div class="container">
+    <span class="badge contact-badge" data-i18n="contact_badge">Parlons-en</span>
+    <h2 data-i18n="contact_title">CONTACT</h2>
+    <p data-i18n="contact_intro">Je suis disponible pour des stages, alternances et missions freelances autour de la data et de l’IA.</p>
+
+    <div class="contact-grid">
+      <div class="contact-card">
+        <i class="fas fa-envelope"></i>
+        <h3 data-i18n="contact_email_title">Email</h3>
+        <a href="mailto:haitlahouari@gmail.com">haitlahouari@gmail.com</a>
+      </div>
+      <div class="contact-card">
+        <i class="fas fa-phone"></i>
+        <h3 data-i18n="contact_phone_title">Téléphone</h3>
+        <a href="tel:0607844716">+212 607844716</a>
+      </div>
+      <div class="contact-card">
+        <i class="fas fa-location-dot"></i>
+        <h3 data-i18n="contact_location_title">Localisation</h3>
+        <p data-i18n="contact_location_value">Meknés, Maroc · Remote OK</p>
+      </div>
+      <div class="contact-card">
+        <i class="fas fa-share-alt"></i>
+        <h3 data-i18n="contact_follow_title">Réseaux</h3>
+        <p data-i18n="contact_follow_cta">Retrouvez-moi sur LinkedIn et GitHub.</p>
+        <div class="contact-socials">
+          <a href="https://github.com/" target="_blank" rel="noreferrer">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/hiba-ait-lahouari-63b30a2b9/" target="_blank" rel="noreferrer">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p data-i18n="footer_text">© 2025 Hiba Ait Lahouari — Tous droits réservés.</p>
+    <div class="footer-links">
+      <a href="#" data-i18n="footer_links_privacy">Politique de confidentialité</a>
+      <span>•</span>
+      <a href="#" data-i18n="footer_links_imprint">Mentions légales</a>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+<script>
+  (function () {
+    const root = document.documentElement;
+    const body = document.body;
+    const themeToggle = document.getElementById('themeToggle');
+    const langSwitch = document.getElementById('langSwitch');
+    const menuToggle = document.getElementById('menuToggle');
+    const nav = document.getElementById('nav');
+    const translations = {
+      fr: {
+        nav_home: 'Accueil',
+        nav_skills: 'Compétences',
+        nav_projects: 'Projets',
+        nav_contact: 'Contact',
+        hero_badge: 'Étudiante en Data Science & IA',
+        hero_title: 'Bonjour, je suis Hiba Ait Lahouari',
+        hero_paragraph: 'Étudiante passionnée en Science des Données et Intelligence Artificielle, spécialisée dans les systèmes intelligents, le Big Data, le machine learning et la cybersécurité. Je conçois des solutions innovantes pour résoudre des problèmes réels à travers l’IA, les systèmes embarqués et l’ingénierie logicielle.',
+        hero_cta_primary: 'Discutons →',
+        hero_cta_secondary: 'Voir mes projets',
+        hero_cta_resume: 'Télécharger mon CV',
+        skills_title: 'COMPÉTENCES',
+        projects_title: 'PROJETS',
+        contact_badge: 'Parlons-en',
+        contact_title: 'CONTACT',
+        contact_intro: 'Je suis disponible pour des stages, alternances et missions freelances autour de la data et de l’IA.',
+        contact_email_title: 'Email',
+        contact_phone_title: 'Téléphone',
+        contact_location_title: 'Localisation',
+        contact_location_value: 'Meknès, Maroc · Remote OK',
+        contact_follow_title: 'Réseaux',
+        contact_follow_cta: 'Retrouvez-moi sur LinkedIn et GitHub.',
+        contact_form_title: 'Envoyez-moi un message',
+        contact_form_name: 'Nom complet',
+        contact_form_name_placeholder: 'Votre nom',
+        contact_form_email: 'Email',
+        contact_form_email_placeholder: 'votre@email.com',
+        contact_form_message: 'Message',
+        contact_form_message_placeholder: 'Décrivez votre projet',
+        contact_form_submit: 'Envoyer',
+        footer_text: '© {year} Hiba Ait Lahouari — Tous droits réservés.',
+        footer_links_privacy: 'Politique de confidentialité',
+        footer_links_imprint: 'Mentions légales'
+      },
+      en: {
+        nav_home: 'Home',
+        nav_skills: 'Skills',
+        nav_projects: 'Projects',
+        nav_contact: 'Contact',
+        hero_badge: 'Data Science & AI Student',
+        hero_title: 'Hi, I am Hiba Ait Lahouari',
+        hero_paragraph: 'Data Science and Artificial Intelligence student focused on intelligent systems, Big Data, machine learning, and cybersecurity. I build innovative solutions for real-world problems through AI, embedded systems, and software engineering.',
+        hero_cta_primary: 'Let’s talk →',
+        hero_cta_secondary: 'See my work',
+        hero_cta_resume: 'Download my resume',
+        skills_title: 'SKILLS',
+        projects_title: 'PROJECTS',
+        contact_badge: 'Let’s connect',
+        contact_title: 'CONTACT',
+        contact_intro: 'Open to internships, apprenticeships, and freelance missions around data and AI.',
+        contact_email_title: 'Email',
+        contact_phone_title: 'Phone',
+        contact_location_title: 'Location',
+        contact_location_value: 'Meknes, Morocco · Remote OK',
+        contact_follow_title: 'Follow',
+        contact_follow_cta: 'Find me on LinkedIn and GitHub.',
+        contact_form_title: 'Send me a note',
+        contact_form_name: 'Full name',
+        contact_form_name_placeholder: 'Your name',
+        contact_form_email: 'Email',
+        contact_form_email_placeholder: 'you@email.com',
+        contact_form_message: 'Message',
+        contact_form_message_placeholder: 'Describe your project',
+        contact_form_submit: 'Send',
+        footer_text: '© {year} Hiba Ait Lahouari — All rights reserved.',
+        footer_links_privacy: 'Privacy policy',
+        footer_links_imprint: 'Legal notice'
+      },
+      ar: {
+        nav_home: 'الرئيسية',
+        nav_skills: 'المهارات',
+        nav_projects: 'المشاريع',
+        nav_contact: 'التواصل',
+        hero_badge: 'طالبة في علوم البيانات والذكاء الاصطناعي',
+        hero_title: 'مرحباً، هبة ايت الهواري',
+        hero_paragraph: 'طالبة شغوفة بعلوم البيانات والذكاء الاصطناعي، متخصصة في الأنظمة الذكية، البيانات الضخمة، التعلم الآلي والأمن السيبراني. أُصمم حلولاً مبتكرة لمعالجة التحديات الواقعية عبر الذكاء الاصطناعي والأنظمة المدمجة والهندسة البرمجية.',
+        hero_cta_primary: 'لنتحدث →',
+        hero_cta_secondary: 'استكشف مشاريعي',
+        hero_cta_resume: 'حمّل سيرتي الذاتية',
+        skills_title: 'المهارات',
+        projects_title: 'المشاريع',
+        contact_badge: 'دعنا نتواصل',
+        contact_title: 'التواصل',
+        contact_intro: 'متاحة للتدريب، عقود التناوب والمهام الحرة في مجال البيانات والذكاء الاصطناعي.',
+        contact_email_title: 'البريد الإلكتروني',
+        contact_phone_title: 'الهاتف',
+        contact_location_title: 'الموقع',
+        contact_location_value: 'مكناس، المغرب · العمل عن بُعد متاح',
+        contact_follow_title: 'وسائل التواصل',
+        contact_follow_cta: 'تواصل معي عبر لينكدإن وGitHub.',
+        contact_form_title: 'أرسل لي رسالة',
+        contact_form_name: 'الاسم الكامل',
+        contact_form_name_placeholder: 'اسمك',
+        contact_form_email: 'البريد الإلكتروني',
+        contact_form_email_placeholder: 'بريدك الإلكتروني',
+        contact_form_message: 'الرسالة',
+        contact_form_message_placeholder: 'اشرح مشروعك',
+        contact_form_submit: 'إرسال',
+        footer_text: '© {year} حِباء آيت الحُواري — جميع الحقوق محفوظة.',
+        footer_links_privacy: 'سياسة الخصوصية',
+        footer_links_imprint: 'الإشعارات القانونية'
+      }
+    };
+
+    const applyTheme = (theme) => {
+      if (theme === 'light') {
+        root.setAttribute('data-theme', 'light');
+      } else {
+        root.removeAttribute('data-theme');
+      }
+      localStorage.setItem('theme', theme);
+    };
+
+    const applyTranslations = (lang) => {
+      const dict = translations[lang] || translations.fr;
+      if (!dict) return;
+      const isRTL = lang === 'ar';
+      document.documentElement.dir = isRTL ? 'rtl' : 'ltr';
+      document.body.classList.toggle('rtl', isRTL);
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const key = el.dataset.i18n;
+        if (!dict[key]) return;
+        if (['INPUT', 'TEXTAREA'].includes(el.tagName)) {
+          el.placeholder = dict[key];
+        } else {
+          el.textContent = dict[key].replace('{year}', new Date().getFullYear());
+        }
+      });
+    };
+
+    const savedTheme = localStorage.getItem('theme') || 'dark';
+    applyTheme(savedTheme);
+
+    themeToggle?.addEventListener('click', () => {
+      const current = root.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
+      applyTheme(current === 'light' ? 'dark' : 'light');
+    });
+
+    const storedLang = localStorage.getItem('lang');
+    const defaultLang = translations[storedLang] ? storedLang : 'fr';
+    langSwitch.value = defaultLang;
+    applyTranslations(defaultLang);
+    langSwitch.addEventListener('change', (event) => {
+      const lang = event.target.value;
+      localStorage.setItem('lang', lang);
+      applyTranslations(lang);
+    });
+
+    menuToggle?.addEventListener('click', () => {
+      const expanded = menuToggle.getAttribute('aria-expanded') === 'true';
+      menuToggle.setAttribute('aria-expanded', String(!expanded));
+      nav.classList.toggle('open');
+    });
+
+    document.querySelectorAll('.skill-title').forEach((title) => {
+      title.addEventListener('click', () => {
+        const targetId = title.dataset.target;
+        const content = document.getElementById(targetId);
+        title.classList.toggle('active');
+        content?.classList.toggle('show');
+      });
+    });
+
+    const modals = document.querySelectorAll('.project-modal');
+    const closeModals = () => {
+      modals.forEach((modal) => {
+        modal.style.display = 'none';
+      });
+      body.style.overflow = '';
+    };
+
+    document.querySelectorAll('.project-card').forEach((card) => {
+      const btn = card.querySelector('.view-details');
+      const projectId = card.dataset.project;
+      btn?.addEventListener('click', () => {
+        const modal = document.getElementById(`modal-${projectId}`);
+        if (modal) {
+          modal.style.display = 'block';
+          body.style.overflow = 'hidden';
+        }
+      });
+    });
+
+    document.querySelectorAll('.close-modal').forEach((closeBtn) => {
+      closeBtn.addEventListener('click', closeModals);
+    });
+
+    window.addEventListener('click', (event) => {
+      if (event.target.classList?.contains('project-modal')) {
+        closeModals();
+      }
+    });
+
+    const contactForm = document.getElementById('contactForm');
+    contactForm?.addEventListener('submit', (event) => {
+      event.preventDefault();
+      alert('Merci pour votre message ! Je vous réponds très vite.');
+      contactForm.reset();
+    });
+
+    if (window.particlesJS) {
+      particlesJS('particles-js', {
+        particles: {
+          number: { value: 70, density: { enable: true, value_area: 800 } },
+          color: { value: '#e652d9' },
+          shape: { type: 'circle' },
+          opacity: { value: 0.4, random: true },
+          size: { value: 3, random: true },
+          line_linked: { enable: true, distance: 150, color: '#ffffff', opacity: 0.2, width: 1 },
+          move: { enable: true, speed: 2, out_mode: 'out' }
+        },
+        interactivity: {
+          detect_on: 'canvas',
+          events: {
+            onhover: { enable: true, mode: 'grab' },
+            onclick: { enable: true, mode: 'push' },
+            resize: true
+          },
+          modes: {
+            grab: { distance: 180, line_linked: { opacity: 0.5 } },
+            push: { particles_nb: 4 }
+          }
+        },
+        retina_detect: true
+      });
+    }
+  })();
+</script>
+</body>
+</html>
